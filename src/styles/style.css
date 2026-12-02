@@ -30,6 +30,9 @@ html {
 }
 
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
     line-height: 1.8em;
     font-weight: 400;
     color: var(--black);
@@ -39,8 +42,8 @@ body {
 
 }
 
-main {
-    min-height: calc(100svh - 374.4px);
+.page-content {
+    flex: 1 0 auto;
 }
 
 a:hover {
@@ -159,10 +162,9 @@ section {
 }
 
 .fullwidth {
-    position: absolute;
     box-sizing: border-box;
     width: 100vw;
-    left: 0;
+    margin-left: calc(50% - 50vw);
     padding-left: var(--margin);
     padding-right: var(--margin);
 }
@@ -214,7 +216,7 @@ p img {
 
 .getintouch {
     margin: 2.5rem auto 3.5rem auto;
-    padding: 10svh 0;
+    padding: 10rem 0;
     position: relative;
 }
 
